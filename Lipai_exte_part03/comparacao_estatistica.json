@@ -1,0 +1,113 @@
+{
+  "delta_f1_macro_medio_3_sementes": -0.19711788756555404,
+  "ic95_bootstrap_pareado_global": [
+    -0.23973710009337218,
+    -0.15729033544360702
+  ],
+  "controle_delta_f1_macro_medio": -0.1868783993971103,
+  "controle_ic95_global": [
+    -0.22640900215197612,
+    -0.14644412344407826
+  ],
+  "detalhes_por_semente": {
+    "seed_0": {
+      "delta_f1_macro": -0.20429632751157178,
+      "ic95_delta_f1_macro": [
+        -0.2599482209527364,
+        -0.15464169453161475
+      ],
+      "delta_acuracia_balanceada": -0.20899978587111168,
+      "ic95_delta_acuracia_balanceada": [
+        -0.25602494168263057,
+        -0.15966250242335198
+      ],
+      "mcnemar_prevista_vs_etapa1": {
+        "b_acertos_so_etapa1": 67,
+        "c_acertos_so_etapa3": 6,
+        "discordantes_b_plus_c": 73,
+        "mcnemar_p_exato": 3.947260651543665e-14,
+        "mcnemar_chi2_corr": 49.31506849315068,
+        "mcnemar_p_chi2_corr": 2.1798118865490324e-12
+      },
+      "controle_real_vs_etapa1": {
+        "delta_f1_macro": -0.17059952229664455,
+        "ic95_delta_f1_macro": [
+          -0.22018708532608502,
+          -0.1254685708146354
+        ],
+        "b_acertos_so_etapa1": 58,
+        "c_acertos_so_etapa3": 6,
+        "discordantes_b_plus_c": 64,
+        "mcnemar_p_exato": 9.029018960445001e-12,
+        "mcnemar_chi2_corr": 40.640625,
+        "mcnemar_p_chi2_corr": 1.829629781013864e-10
+      }
+    },
+    "seed_1": {
+      "delta_f1_macro": -0.19205984348133087,
+      "ic95_delta_f1_macro": [
+        -0.24553047740640987,
+        -0.14156763192824878
+      ],
+      "delta_acuracia_balanceada": -0.18639366178490602,
+      "ic95_delta_acuracia_balanceada": [
+        -0.23559647650073032,
+        -0.13564683906142527
+      ],
+      "mcnemar_prevista_vs_etapa1": {
+        "b_acertos_so_etapa1": 70,
+        "c_acertos_so_etapa3": 8,
+        "discordantes_b_plus_c": 78,
+        "mcnemar_p_exato": 1.7449045276511964e-13,
+        "mcnemar_chi2_corr": 47.705128205128204,
+        "mcnemar_p_chi2_corr": 4.953926158179911e-12
+      },
+      "controle_real_vs_etapa1": {
+        "delta_f1_macro": -0.18142690720617516,
+        "ic95_delta_f1_macro": [
+          -0.2377309968767578,
+          -0.13169258257354816
+        ],
+        "b_acertos_so_etapa1": 65,
+        "c_acertos_so_etapa3": 9,
+        "discordantes_b_plus_c": 74,
+        "mcnemar_p_exato": 1.3509940352772294e-11,
+        "mcnemar_chi2_corr": 40.87837837837838,
+        "mcnemar_p_chi2_corr": 1.6200363273100038e-10
+      }
+    },
+    "seed_2": {
+      "delta_f1_macro": -0.19499749170375946,
+      "ic95_delta_f1_macro": [
+        -0.25018873490522786,
+        -0.1429435141855997
+      ],
+      "delta_acuracia_balanceada": -0.1986152098476608,
+      "ic95_delta_acuracia_balanceada": [
+        -0.2477397108970058,
+        -0.14449732470990592
+      ],
+      "mcnemar_prevista_vs_etapa1": {
+        "b_acertos_so_etapa1": 69,
+        "c_acertos_so_etapa3": 10,
+        "discordantes_b_plus_c": 79,
+        "mcnemar_p_exato": 5.544696639021875e-12,
+        "mcnemar_chi2_corr": 42.58227848101266,
+        "mcnemar_p_chi2_corr": 6.777056693607619e-11
+      },
+      "controle_real_vs_etapa1": {
+        "delta_f1_macro": -0.2086087686885112,
+        "ic95_delta_f1_macro": [
+          -0.25761403038670216,
+          -0.15974679743098524
+        ],
+        "b_acertos_so_etapa1": 72,
+        "c_acertos_so_etapa3": 8,
+        "discordantes_b_plus_c": 80,
+        "mcnemar_p_exato": 5.375095844566712e-14,
+        "mcnemar_chi2_corr": 49.6125,
+        "mcnemar_p_chi2_corr": 1.873168287147564e-12
+      }
+    }
+  }
+}
